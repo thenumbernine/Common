@@ -1,6 +1,6 @@
-### Common classes other projects use
+[![BuyMeACoffee](https://img.shields.io/badge/BuyMeA-Coffee-tan.svg)](https://buymeacoffee.com/thenumbernine)<br>
 
-[![Donate via Stripe](https://img.shields.io/badge/Donate-Stripe-green.svg)](https://buy.stripe.com/00gbJZ0OdcNs9zi288)<br>
+### Common classes other projects use
 
 This repo also contains the base Makefile for all my other C++ projects.
 
@@ -20,7 +20,7 @@ also allowed:
 	make debug
 		or
 	make <platform>_debug
-	
+
 	make release
 		or
 	make <platform>_release
